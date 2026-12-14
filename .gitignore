@@ -1,0 +1,17 @@
+
+# NetBeans generated files
+**/build/
+**/dist/
+**/nbproject/private/
+*.class
+*.log
+*.war
+
+# Ignore duplicate nested project
+/agentsWeb/
+
+# Temporary files
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp

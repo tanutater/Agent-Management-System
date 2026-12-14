@@ -1,0 +1,108 @@
+body {
+    background: #0a0a0a;
+    color: #ffd700;
+    font-family: Arial;
+}
+
+/* Center everything like login */
+.container {
+    width: 80%;
+    margin: auto;
+    margin-top: 50px;
+    text-align: center;
+}
+
+/* Title */
+.title {
+    font-size: 30px;
+    margin-bottom: 25px;
+    color: #ffd700;
+}
+
+/* Table (for agent missions / head view) */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 15px;
+}
+
+th {
+    padding: 12px;
+    background: #111;
+    color: #ffd700;
+    border: 1px solid #ffd700;
+}
+
+td {
+    padding: 15px;
+    background: #111;
+    border: 1px solid #ffd700;
+}
+
+tr td:first-child {
+    border-radius: 10px 0 0 10px;
+}
+
+tr td:last-child {
+    border-radius: 0 10px 10px 0;
+}
+
+tr:hover td {
+    background: #1a1a1a;
+}
+
+/* Status */
+.completed {
+    color: lightgreen;
+    font-weight: bold;
+}
+
+.pending {
+    color: orange;
+    font-weight: bold;
+}
+
+/* Buttons */
+.btn {
+    background: black;
+    color: #ffd700;
+    border: 1px solid #ffd700;
+    padding: 8px 14px;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.btn:hover {
+    background: #ffd700;
+    color: black;
+}
+
+/* INPUT (FIXED PROPERLY) */
+.input {
+    width: 250px;
+    padding: 10px;
+    border: 1px solid #ffd700;
+    background: #0a0a0a;   /* 🔥 match body (important) */
+    color: #ffd700;
+    border-radius: 8px;
+    outline: none;
+
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+}
+
+.input::placeholder {
+    color: #888;
+}
+
+/* Focus glow (same feel everywhere) */
+.input:focus {
+    border: 1px solid #fff176;
+    box-shadow: 0 0 5px #ffd700;
+}
+
+/* Spacing between forms */
+form {
+    margin-bottom: 15px;
+}
